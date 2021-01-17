@@ -8,7 +8,7 @@
 
 ***
 
-![Grid](other/demo-1.png "DataGrid attached to document body")
+![Grid](https://github.com/YaserFarghaly/Javascript-Data-Grid/wiki/other/demo-1.png "DataGrid attached to document body")
 
 ```javascript
 
@@ -84,11 +84,11 @@ let data = [];
 ```
 Click on the grid to activate it.
 
-![Grid](https://github.com/YaserFarghaly/Javascript-Data-Grid/blob/main/other/grid-1.png "DataGrid attached to document body")
+![Grid](https://github.com/YaserFarghaly/Javascript-Data-Grid/wiki/other/grid-1.png "DataGrid attached to document body")
 
 Now press shift key + i to insert new record.
 
-![alt text](https://github.com/YaserFarghaly/Javascript-Data-Grid/blob/main/other/grid-2.png "DataGrid attached to document body")
+![alt text](https://github.com/YaserFarghaly/Javascript-Data-Grid/wiki/other/grid-2.png "DataGrid attached to document body")
 
 *dbleclick to edit or hit enter on activated cell*
 
@@ -137,7 +137,7 @@ We can provide ordered array that matchs columns metadata
  
  
  
-![Grid](https://github.com/YaserFarghaly/Javascript-Data-Grid/blob/main/other/grid-3.png "DataGrid attached to document body")
+![Grid](https://github.com/YaserFarghaly/Javascript-Data-Grid/wiki/other/grid-3.png "DataGrid attached to document body")
 
 Now if we change the price or quantity total will be calculated according to the post-edit event.
 
@@ -189,5 +189,5 @@ To remove grouping product code, just add  locale options
 
 ```
 
-![Grid](https://github.com/YaserFarghaly/Javascript-Data-Grid/blob/main/other/grid-4.png "DataGrid attached to document body")
+![Grid](https://github.com/YaserFarghaly/Javascript-Data-Grid/wiki/other/grid-4.png "DataGrid attached to document body")
 
