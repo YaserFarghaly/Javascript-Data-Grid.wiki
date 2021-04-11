@@ -1,4 +1,20 @@
-# Metadata options
+# Datagrid global options
+
+| Key word            | Required | Description                                                                                  |
+|---------------------|----------|----------------------------------------------------------------------------------------------|
+| read_only           | no       | read only datagrid, Boolean                                                                  |
+| selector            | no       | selector check box, Boolean                                                                  |
+| selector_start      | no       | checkbox position at column 0, Boolean                                                       |
+| selector_label      | no       | selector column label default ''                                                             |
+| locale              | no       | locale if not specified browser locale will be used                                          |
+| input_date_format   | no       | iso8601 or integer for unix date time                                                        |
+| insert_key          | no       | shortcut key for insert default is ctrl+KeyI                                                 |
+| unselect_key        | no       | shortcut key to unselect row default is shift+KeyU                                           |
+| delete_key          | no       | shortcut key to delete selected rows defalt is shift+KeyD\|Delete , delete button or shift+D |
+| output_date_locale  | no       | output date formate locale                                                                   |
+| output_date_options | no       | output date format locale options                                                            |
+
+# Metadata columns options
 
 | Key word      | Required | Description                                                                                                                             |
 |---------------|----------|-----------------------------------------------------------------------------------------------------------------------------------------|
