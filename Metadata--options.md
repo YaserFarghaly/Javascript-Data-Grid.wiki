@@ -15,7 +15,7 @@
 | output_date_options | no       | output date format locale options                                                            |
 
 # Metadata columns options
-
+Override global options
 | Key word      | Required | Description                                                                                                                             |
 |---------------|----------|-----------------------------------------------------------------------------------------------------------------------------------------|
 | name          | yes      | column name                                                                                                                             |
