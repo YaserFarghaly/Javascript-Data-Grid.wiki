@@ -22,7 +22,7 @@ Override global options
 | type          | yes      | text, number date, boolean                                                                                                              |
 | label         | no       | column label to display                                                                                                                 |
 | extended_sort | no       | sort columns array of columns positions ex [1,2]                                                                                        |
-| display       | no       | if set to false column will not be hidden                                                                                               |
+| display       | no       | if set to false column will be hidden                                                                                               |
 | primary_key   | no       | to be included in json output                                                                                                           |
 | max           | no       | to validate the maximum value                                                                                                           |
 | min           | no       | to validate the minimum value                                                                                                           |
