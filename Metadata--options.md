@@ -29,7 +29,7 @@ Override global options
 | in            | no       | to validate column valid values array                                                                                                   |
 | nowrap        | no       | to prevent text warpping default is false                                                                                               |
 | required      | no       | to validate not null columns, valid values true or false                                                                                |
-| locale        | no       | colun locale, default is browser locale ex 'en-GB'                                                                                      |
+| locale        | no       | column locale, default is browser locale ex 'en-GB'                                                                                      |
 | validator     | no       | name of column validator class                                                                                                          |
 | editor        | no       | name of column editor class                                                                                                             |
 | options       | no       | locale options provided as object ex {                 minimumFractionDigits: 2,                 maximumFractionDigits: 2             } |
