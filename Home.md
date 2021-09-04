@@ -28,7 +28,7 @@ output:
 ```html
 
     <link rel="stylesheet" href="dist/css/selim.data-grid-1.0.0.css">
-    <script src="dist/js/selim.data-grid-1.0.0.js"></script>
+    <script src="dist/js/selim.data-grid-1.0.1.js"></script>
 
 ```
 
